@@ -1,0 +1,56 @@
+============================================
+ ONG SYSTEM v2.0 - Sistema de Gestão para ONGs
+============================================
+
+COMO ARRANCAR O SISTEMA:
+------------------------
+1. Duplo clique em "arrancar_backend.bat"
+   → Aguardar instalar e iniciar (pode demorar na 1ª vez)
+   → Backend: http://localhost:8000
+   → Documentação API: http://localhost:8000/docs
+
+2. Duplo clique em "arrancar_frontend.bat"
+   → O browser abrirá automaticamente: http://localhost:3000
+
+UTILIZADORES PADRÃO:
+---------------------
+Country Director  → admin@ong.mz        / Admin@2024
+Finance Manager   → finance@ong.mz      / Finance@2024
+Procurement       → procurement@ong.mz  / Proc@2024
+
+MÓDULOS DISPONÍVEIS:
+---------------------
+✅ Dashboard        — Resumo geral, PRs, despesas recentes
+✅ Purchase Request — Criar, aprovar, listar, filtrar
+✅ RFQ              — Request for Quotation, prazo limite
+✅ Cotações         — Registar cotações por fornecedor, adjudicar
+✅ Fornecedores     — Cadastro com NUIT, categoria, contacto
+✅ Orçamento        — Budget Lines, planeado vs executado, Burn Rate
+✅ Despesas         — Registar, aprovar, ligar a budget line
+✅ Projetos         — Criar e gerir projectos com doador
+
+FLUXO DE PROCUREMENT:
+-----------------------
+PR (Pendente) → Aprovação → RFQ criado → Cotações recebidas → Adjudicação
+
+PERMISSÕES POR PERFIL:
+-----------------------
+Country Director   → tudo
+Finance Manager    → aprovação PR/despesas, criar projetos/budget lines
+Project Manager    → aprovar PRs
+Procurement Officer → criar PRs, RFQs, cotações
+Auditor            → apenas visualizar
+
+PRÓXIMOS MÓDULOS:
+------------------
+□ Tesouraria (Caixa, Banco, Petty Cash, Adiantamentos)
+□ Recursos Humanos (Contratos, Salários, Timesheets)
+□ Segurança Operacional (Travel Requests, Incidents)
+□ M&E (Indicadores, Actividades, Beneficiários)
+□ Relatórios PDF / Export Excel
+
+REQUISITOS:
+-----------
+- Python 3.9+
+- Node.js 16+
+============================================
